@@ -103,3 +103,11 @@ python3 -c "import torch; print('PyTorch Version:', torch.__version__, 'CUDA Ava
 # Execute a notebook headless via jupyter nbconvert (or test exported scripts)
 jupyter nbconvert --to notebook --execute llm/notebooks/01_bpe_tokenizer.ipynb --output executed_01.ipynb
 ```
+
+---
+
+## 🎓 6. Learning Sessions
+
+- Whenever the user wants to learn, study, or continue an LLM/VLM topic or notebook phase, load the `socratic-tutor` skill (`.claude/skills/socratic-tutor/`, copied unmodified from https://github.com/janestreet/agent_skills) and follow it. Treat this as standing confirmation of intent; one-off factual questions still get a direct answer.
+- Topic order follows the phases in section 3. Notebook tasks are the practical exercises: the user writes the code; do not fill in `TODO` cells for them unless they say "just tell me".
+- At session start, resume from `LEARNING_PROGRESS.md` if it exists. After each skill-map level change, write the skill's "save state" block there and commit it, since cloud containers are discarded.
