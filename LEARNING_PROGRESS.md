@@ -1,13 +1,13 @@
 # Learning progress (socratic-tutor saved state)
 
 Topic: LLMs and VLMs from scratch. Target level: 4/5 per subskill.
-Status: diagnostic complete. Current focus: 2b (attention), leading into GQA. Mode: code-driven, notebook 02 task by task; user pushes to main, tutor pulls and tests.
+Status: diagnostic complete. Current focus: 2e (GQA, notebook 02 Task 3). Mode: code-driven, notebook 02 task by task; user pushes to main, tutor pulls and tests.
 
 | Subskill | Level | Basis |
 |---|---|---|
 | 1. Tokenization (BPE) | 2 | Knows bytes then merges; correct encode result, could not state the merge-selection rule |
 | 2a. What an LLM predicts (tokens to logits) | 1 | Knows one score per vocab entry; per-position targets and logits shape still open |
-| 2b. Attention and causal masking | 0 | Did not know the term "attend" |
+| 2b. Attention and causal masking | 3 | Explained future leakage, the -inf mask and the diagonal choice with guidance; `causal_attention` verified against the PyTorch reference |
 | 2c. RMSNorm | 3 | Correct implementation (verified by running it); explained the sqrt(d) gap to L2 norm after first blaming `gain`. Needs unprompted recall for 4 |
 | 2d. RoPE | 3 | Derived the (m - n) dependence with guidance; implementation verified by running it; explained rotate_half pairing after an example |
 | 2e. GQA, SwiGLU, full stack | 0 | Not tested, provisional |
@@ -21,4 +21,5 @@ Status: diagnostic complete. Current focus: 2b (attention), leading into GQA. Mo
 - Notebook 02 Task 1 and Task 2 test cells still check shapes only; user has been given value asserts to add.
 - RoPE uses the half-split pair layout (i, i + d/2), which is valid. Do not ask for a change to interleaved pairs.
 - Unanswered: which RoPE pair rotates fastest and slowest, and why have both. Use as spaced review.
-- Re-ask diagnostic questions 1 (logits) and 5 (what "cat" may attend to) once 2a and 2b are taught.
+- `causal_attention` builds its mask on the CPU, so it fails for CUDA inputs; user to add `device=q.device`.
+- Re-ask diagnostic question 1 (logits shape and meaning) at Task 5.
