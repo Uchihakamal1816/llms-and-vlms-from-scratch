@@ -1,7 +1,7 @@
 # Learning progress (socratic-tutor saved state)
 
 Topic: LLMs and VLMs from scratch. Target level: 4/5 per subskill.
-Status: diagnostic complete. Current focus: 2f (SwiGLU, notebook 02 Task 4). Mode: code-driven, notebook 02 task by task; user pushes to main, tutor pulls and tests.
+Status: diagnostic complete. Current focus: 2g (TransformerBlock then TransformerLM, notebook 02 Task 5). Mode: code-driven, notebook 02 task by task; user pushes to main, tutor pulls and tests.
 
 | Subskill | Level | Basis |
 |---|---|---|
@@ -10,8 +10,9 @@ Status: diagnostic complete. Current focus: 2f (SwiGLU, notebook 02 Task 4). Mod
 | 2b. Attention and causal masking | 3 | Explained future leakage, the -inf mask and the diagonal choice with guidance; `causal_attention` verified against the PyTorch reference |
 | 2c. RMSNorm | 3 | Correct implementation (verified by running it); explained the sqrt(d) gap to L2 norm after first blaming `gain`. Needs unprompted recall for 4 |
 | 2d. RoPE | 3 | Derived the (m - n) dependence with guidance; implementation verified by running it; explained rotate_half pairing after an example |
-| 2e. GQA | 3 | Found the head mismatch, wrote the repeat_interleave line; implementation matches a reference for 4, 2 and 1 KV heads. Reason RoPE skips `v` only partly explained |
-| 2f. SwiGLU, full stack | 0 | Not tested, provisional |
+| 2e. GQA | 3 | Found the head mismatch, wrote the repeat_interleave line; implementation matches a reference for 4, 2 and 1 KV heads. Explained why RoPE skips `v` after a follow-up |
+| 2f. SwiGLU | 2 | Implementation from a skeleton, verified against the formula; role of the gate not yet explained |
+| 2g. Transformer block and full model | 0 | Not tested, provisional |
 | 3. Pretraining | 0 | Not tested, provisional |
 | 4. KV cache and sampling | 0 | Not tested, provisional |
 | 5. SFT and LoRA | 0 | Not tested, provisional |
