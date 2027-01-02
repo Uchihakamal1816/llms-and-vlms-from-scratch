@@ -13,7 +13,7 @@ Status: diagnostic complete. Current focus: 3 (pretraining, notebook 03). Notebo
 | 2e. GQA | 3 | Found the head mismatch, wrote the repeat_interleave line; implementation matches a reference for 4, 2 and 1 KV heads. Explained why RoPE skips `v` after a follow-up |
 | 2f. SwiGLU | 2 | Implementation from a skeleton, verified against the formula; role of the gate not yet explained |
 | 2g. Transformer block and full model | 2 | Block correct after fixing norms that were created but unused; full model written from a skeleton and verified, including overfitting one batch; residual question unanswered |
-| 3. Pretraining | 0 | Not tested, provisional |
+| 3. Pretraining | 2 | Found the TokenDataset off-by-one and wrote a correct fix; gave the ln(V) starting loss; found the missing zero_grad after a hint. Next: learning rate schedule, then the full loop |
 | 4. KV cache and sampling | 0 | Not tested, provisional |
 | 5. SFT and LoRA | 0 | Not tested, provisional |
 | 6-10. VLM branch | 0 | Not tested, provisional |
