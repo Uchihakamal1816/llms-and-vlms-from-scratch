@@ -1,7 +1,7 @@
 # Learning progress (socratic-tutor saved state)
 
 Topic: LLMs and VLMs from scratch. Target level: 4/5 per subskill.
-Status: diagnostic complete. Current focus: 3 (pretraining, notebook 03). Notebook 02 code complete and verified. Mode: code-driven, notebook 02 task by task; user pushes to main, tutor pulls and tests.
+Status: diagnostic complete. Current focus: 3 (pretraining, notebook 03). Notebook 02 code complete and verified. Mode: review-first (user's choice): tutor writes routine code, user predicts behaviour, finds planted bugs and writes key lines. User pushes to main, tutor pulls and tests.
 
 | Subskill | Level | Basis |
 |---|---|---|

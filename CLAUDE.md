@@ -109,5 +109,5 @@ jupyter nbconvert --to notebook --execute llm/notebooks/01_bpe_tokenizer.ipynb -
 ## 🎓 6. Learning Sessions
 
 - Whenever the user wants to learn, study, or continue an LLM/VLM topic or notebook phase, load the `socratic-tutor` skill (`.claude/skills/socratic-tutor/`, copied unmodified from https://github.com/janestreet/agent_skills) and follow it. Treat this as standing confirmation of intent; one-off factual questions still get a direct answer.
-- Topic order follows the phases in section 3. Notebook tasks are the practical exercises: the user writes the code; do not fill in `TODO` cells for them unless they say "just tell me".
+- Topic order follows the phases in section 3. Notebook tasks are the practical exercises, in review-first mode (chosen by the user): Claude writes the routine code, and the user predicts what it does, finds planted bugs, and writes only the key lines. Always say when a bug has been planted, and give the corrected code once it is found. Never commit planted bugs to the notebooks.
 - At session start, resume from `LEARNING_PROGRESS.md` if it exists. After each skill-map level change, write the skill's "save state" block there and commit it, since cloud containers are discarded.
